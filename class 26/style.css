@@ -1,0 +1,93 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Englebert", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-weight: 400;
+  font-style: normal;
+  height: 50vh;
+   background-image: url(wp.jpg);
+    background-repeat: no-repeat;
+    background-size: cover
+}
+
+.container{
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(203, 223, 251);
+    height: auto;
+    width: 50vh;
+    box-shadow: 4px 5px 6px black;
+}
+
+.header{
+    text-align: center;
+    padding: 10px;
+    padding-left: 50px;
+    font-family:"Englebert";
+    font-size: 40px;
+    font-weight: 300px;
+    border-bottom: 0.5px solid white;
+    margin-bottom: 20px;
+
+}
+
+.container i{
+    font-size: 60px;
+    position: absolute;
+    top: 13%;
+    left: 39%;
+    color: rgb(0, 0, 0);
+
+}
+
+.add-task{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+input{
+    padding: 7px;
+    border-radius: 5px;
+    background-color: rgb(242, 252, 199)
+   
+
+}
+
+button:hover{
+    border: 1px solid black;
+    box-shadow: 2px 2px;
+}
+
+button{
+    
+    color: black;
+    padding: 4px;
+    border-radius: 15px;
+    font-size: medium;
+  font-family: "Englebert", cursive;
+  font-weight: 400;
+  font-style: normal;
+  background-color: rgb(247, 184, 227);
+}
+
+ul{
+    list-style: none;
+    padding: 15px;
+
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 8px;
+    margin-bottom:7px  ;
+}
+
